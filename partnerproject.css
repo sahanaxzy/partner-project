@@ -1,0 +1,26 @@
+@keyframes bounce {
+    from {}
+    50% {transform: translateY(-100px);}
+    to{}
+}
+
+.boxWrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: black;
+}
+
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    font-size: large;
+    background-color: grey;
+    animation: bounce 3s ease infinite;
+
+}
